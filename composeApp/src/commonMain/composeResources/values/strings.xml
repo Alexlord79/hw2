@@ -1,0 +1,11 @@
+<resources>
+    <string name="slogan">Discover Your\nDream Job here</string>
+    <string name="invitation">Explore all the existing job roles based on your interest and study major</string>
+    <string name="login">Login</string>
+    <string name="labelEmail">Email</string>
+    <string name="placeholderEmail">Enter your email</string>
+    <string name="labelPassword">Password</string>
+    <string name="placeholderPassword">Enter your password</string>
+    <string name="forgot">Forgot your password?</string>
+    <string name="signIn">Sign in</string>
+</resources>
